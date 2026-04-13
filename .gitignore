@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+frontend/.env
+.idea/
+.vscode/
+.DS_Store
+alembic/versions/__pycache__/
+frontend/node_modules/
+frontend/dist/

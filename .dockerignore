@@ -1,0 +1,14 @@
+.git
+.gitignore
+.DS_Store
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+frontend
+frontend/node_modules
+frontend/dist
